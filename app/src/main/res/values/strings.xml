@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">سباكة برو</string>
+    <string name="tagline">سوق السباكة والأدوات الصحية الذكي</string>
+    <string name="role_customer">بوابة العميل</string>
+    <string name="role_merchant">بوابة التاجر</string>
+    <string name="role_delivery">الشحن والمندوب</string>
+    <string name="role_admin">الإدارة المركزية</string>
+    <string name="new_boq">إنشاء مقايسة ذكية</string>
+    <string name="currency_egp">ج.م</string>
+</resources>
